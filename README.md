@@ -1,16 +1,31 @@
 ## Hi there 👋
+# 👋 Hi, I'm Meghana!
 
-<!--
-**meghananagandla2-hub/meghananagandla2-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🌸 About Me
+- 🎓 Engineering Student – Electronics and Communication Engineering (ECE).
+- 💻 Interested in Software Development and Technology.
+- 🌱 Currently Learning Python and Node.js.
+- 🚀 Exploring Web Development and AI.
+- 🎯 Passionate about learning new technologies and building projects.
 
-Here are some ideas to get you started:
+### 🛠️ Technical Skills
+- Python
+- HTML & CSS
+- JavaScript
+- Node.js
+- Git & GitHub
+- VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📚 Currently Learning
+- Python Programming
+- Full Stack Development
+- Artificial Intelligence
+
+### 💡 My Goal
+To become a skilled developer by learning, practicing, and building real-world projects.
+
+### ✨ Fun Fact
+I believe that every expert was once a beginner!
+
+---
+⭐ Thanks for visiting my profile!
